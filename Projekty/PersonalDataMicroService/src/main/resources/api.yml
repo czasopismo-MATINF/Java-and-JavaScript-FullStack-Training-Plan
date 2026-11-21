@@ -1,0 +1,28 @@
+openapi: 3.0.0
+info:
+  title: Ad API
+  version: 1.0.0
+
+paths:
+
+  /testresponse:
+    get:
+      summary: Get test response.
+      responses:
+        200:
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TestResponse'
+
+components:
+  schemas:
+
+    TestResponse:
+      type: object
+      description: Test response with.
+      properties:
+        message:
+          type: string
+

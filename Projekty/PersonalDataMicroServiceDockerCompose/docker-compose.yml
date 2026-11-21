@@ -1,0 +1,51 @@
+services:
+
+  pg:
+    image: postgres:17.9
+    container_name: personaldata-pg
+    restart: always
+    # set shared memory limit when using docker compose
+    shm_size: 128mb
+    # or set shared memory limit when deploy via swarm stack
+    #volumes:
+    #  - type: tmpfs
+    #    target: /dev/shm
+    #    tmpfs:
+    #      size: 134217728 # 128*2^20 bytes = 128Mb
+    environment:
+      POSTGRES_USER: pguser
+      POSTGRES_PASSWORD: pgpassword
+      POSTGRES_DB: social
+    volumes:
+      - personaldata-pgdata:/var/lib/postgresql/data
+      - ./initdb:/docker-entrypoint-initdb.d
+    ports:
+      - 10100:5432
+
+  pgadmin:
+    image: dpage/pgadmin4:9.13.0
+    container_name: personaldata-pgadmin
+    ports:
+      - 10101:80
+    restart: always
+    environment:
+      PGADMIN_DEFAULT_EMAIL: pgadmin@example.com
+      PGADMIN_DEFAULT_PASSWORD: pgadminpassword
+      PGADMIN_LISTEN_PORT: 80
+    volumes:
+      - personaldata-pgadmindata:/var/lib/pgadmin
+    depends_on:
+      - pg
+
+  personaldata-ms:
+    image: personaldata_ms:latest
+    container_name: personaldata-ms
+    restart: always
+    logging:
+      driver: json-file
+    ports:
+      - 10102:8080
+    
+volumes:
+  personaldata-pgdata:
+  personaldata-pgadmindata:
