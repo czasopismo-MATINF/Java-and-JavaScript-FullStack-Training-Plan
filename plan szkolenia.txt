@@ -1,0 +1,150 @@
+Szkolenie z programowania:
+podstaw języka Java z wykorzystaniem podstaw struktur danych i algorytmów,
+elementy architektury mikro-serwisów, Spring Boot, fullstack React
+
+Czasopismo MATINF
+Programowanie
+Programowanie = rozwiązywanie problemów z użyciem wiedzy informatycznej
+Zapisywanie algorytmów = ciągów instrukcji zrozumiałych do wykonania
+Program = konkretny zapis algorytmu w danym języku programowania
+Język programowania = język zrozumiały przez komputer
+Języki wysokiego poziomu i kompilatory
+Java trivia
+Obiektowy język programowania stworzony przez firmę Sun, rozwijany przez Oracle Corporation, James Gosling, zajrzeć do Wikipedii
+https://www.tiobe.com/tiobe-index/
+Maszyna wirtualna (byte code, WORA)
+na Android, Android Studio, Lego Mindstorm
+JRE/JDK – różnice, ewentualna instalacja, https://adoptium.net/temurin/releases, https://www.oracle.com/java/technologies/downloads/)
+Dzień dobry Świecie
+Ogólna struktura programu
+Kompilowanie javac
+Uruchamianie java
+Środowiska Eclipse, IntelliJ, Processing (ewentualna instalacja, uruchomienie)
+Stworzenie projektu/katalog workspace/kompilacja, budowanie, uruchomienie w IDE, jar
+Dzień 1
+Instalacja i konfiguracja oprogramowania
+Zmienne
+Typy proste, String
+Instrukcja przypisania, Scanner(System.in, System.out.print) – wczytywanie i wypisywanie zmiennej
+Ćwiczenia: program wczytujący i wypisujący dane adresowe
+Operatory i wyrażenia
+Ćwiczenia: kalkulator z wszystkimi działaniami, konwersja pomiedzy skalami Celsjusza i Fahrenheita, skomplikowana funkcja wymierna, obiekt Math, obliczanie pól figur geometrycznych
+Bloki kodu, zasięg widoczności zmiennej
+Instrukcja if
+Ćwiczenia: obliczanie maksymalnej z trzech liczb przy pomocy if i ?, obliczanie oceny z egzaminu na podstawie ilości punktów, rozwiązanie równania kwadratowego z deltą, rozwiązanie układu dwóch równań liniowych metodą wyznaczników, kalkulator z walidacją, obliczanie pól figur z walidacją
+Operator trójagrumentowy ?
+Instrukcja switch
+Ćwiczenia: kalkulator z instrukcją switch, obliczanie pól figur geometrycznych z instrukcją switch, sortowanie trzech liczb, obliczanie dnia tygodnia dla daty po 2000 roku
+Dzień 2
+Diagramy blokowe, najlepiej przy suchościeralnej tablicy, (min/max, suma liczb wczytywanych, wypisywanie liczb nieparzystych, poszukiwanie dzielnika liczby, obliczanie silnii, NWD (Euklidesa) (pętla), liczby pierwszej (pętla), liczby Fibonacciego (pętle, rekurencja), metoda Newtona, obliczanie sumy dzielników liczby, potęgowanie liczby, metoda bisekcji w odgadywaniu, winda w bloku), https://app.diagrams.net/, algorytmy (przepisy kulinarne, instrukcje dla pilotów na wypadek awarii, instrukcje wymiany baterii, instrukcje obsługi), opina: żaden ludzki system nie jest idealnie zaprojektowany, żaden algorytm nie jest zupełnie poprawny
+Ćwiczenia: algorytm korzystania z serwisu społecznościowego, telefonu komórkowego, działania windy, robienia pizzy, budowania muru, domu, jedzenia śniadania, przygotowania jajecznicy, bankomatu
+Processing: poruszająca się elipsa, zmiana kierunku przy kliknięciu, podążanie w kierunku kliknięcia myszy, przeciąganie pod wpływem myszy, dodawanie elipsy w miejscu kliknięcia myszy
+Pętla for, ćwiczenia: wypisanie 10 razy dowolnego napisu, wypisanie liczb parzystych z zadanego przedziału, wypisanie co trzecią liczbę, liczby podzielne przez 3 lub 7, sprawdzanie czy liczba jest pierwsza
+Pętla while, do-while, ćwiczenia: odgadywanie liczby wylosowanej przez algorytm, kalkulator z dnia poprzedniego z zapętlonym menu, ćwiczenia na zagnieżdżone pętle: rysowanie figur na konsoli – trójkąty, prostokąty wypełnione lub nie, wyrysowanie połówki choinki, wyrysowanie tabliczki mnożenia, wyrysowanie szachownicy ox o zadanym rozmiarze, wyrysowanie tabelki z bokami -|+, wypisać wszystkie znaki ascii
+Instrukcje break, continue
+Metody i funkcje, parametry, argumenty, wartość zwracana, ćwiczenia: napisać metodę sprawdzającą czy funkcja jest pierwsza, wypisywanie liczb pierwszych z zadanego przedziału, napisać metodę obliczającą sumę dzielników, poszukiwanie liczb doskonałych i zaprzyjaźnionych, metoda obliczająca sumę cyfr danej liczby, poszukiwanie liczb, w których suma cyfr jest ich dzielnikiem
+Rekurencja, stos, ćwiczenia: liczby Fibonaciiego (przez stos i rekurencję), silnia, problem Hanoi
+Metoda varargs, pętla foreach, parametry funkcji main, ćwiczenia: kalkulator z parametrami z linii komend
+Dzień 3
+Tablice, inicjalizacja
+Tablice i pętla for, pętla foreach
+Ćwiczenia: (NAPISAĆ METODY) wypisywanie elementów tablicy, wczytywanie do tablicy, wpisywanie do tablicy losowych elementów, wypisywanie co drugi element tablicy, sumowanie elementów w tablicy, znajdowanie max/min w tablicy, zliczanie ilości wystąpień elementów max/min w tablicy, znajdowanie elementu drugiego co do wielkości w tablicy, przetworzenie elementów z potęgowaniem do drugiej tablicy
+Sortowanie tablic: przez wybieranie, wstawianie, bąbelkowe
+Ćwiczenia: zaimplementowanie sortowań, obliczanie czasów sortowań, java.util.Arrays
+Tablice dwuwymiarowe
+Ćwiczenia: przygotowanie tablicy z pionkami i wyrysowanie jej na konsoli, (NAPISAĆ METODY) generowanie losowych tablic, wypisywanie tablic, zliczanie elementów parzystych i nieparzystych, sumowanie elementów nad przekątną, mnożenie macierzy, odbijanie symetryczne macierzy kwadratowej, obracanie macierzy kwadratowej o 90 stopni
+Ćwiczenia: sprawdzanie czy w tablicy jest palindrom, anagram, obliczanie najmniejszej odległości pomiędzy kolejnymi liczbami w tablicy, odwracanie tablicy, rekurencja – obliczanie wyznacznika macierzy, sito Eratostenesa
+Processing: okręgi o różnych wielkościach i prędkościach
+Dzień 4
+Pojęcie obiektu, enkapsulacja, pola, metody, ćwiczenia: wymienić 10 obiektów z własnościami i metodami z wybranej dziedziny
+Obiekty, pola, metody, konstruktory, inicjalizacja {}, słowo this, tworzenie obiektów (operator new) i korzystanie z nich, null, specyfikatory private, package private, protected, public, beany, gettery, settery, recordy
+Ćwiczenia: przygotować klasy do reprezentacji figur geometrycznych (punkt, koło, kwadrat, prostokąt, elipsa), do obsługi osoby (generowanie getterów, setterów, konstruktorów, recordy), przygotować klasę do obsługi dat (enumy), do obsługi wektorów, do obsługi kart do gry (enumy i typy zagnieżdżone), wygenerować tablicę losowych 52 kart, klasy dla banku
+Słowa kluczowe static, final, blok static, klasy wewnętrzne, dokładniej enumy
+Ćwiczenia: na klasy, wczytanie układu okresowego z pliku tekstowego
+Processing: okręgi o różnych wielkościach i prędkościach obiektowo
+Dzień 5
+Dziedziczenie, klasa bazowa, specyfikatory private, package private, protected, public, overriding(instance)/hiding(static), wirtualne wywołanie, polimorfizm, słowa kluczowe super, final, używanie klasy bazowej jako typu z tablicami
+Słowa kluczowe sealed, non-sealed, record
+Agregacja, kompozycja, UML, elementy diagramów klasowych
+Klasy abstrakcyjne, metody abstrakcyjne, ćwiczenie: stworzyć hierarchię klas dla płaskich figur geometrycznych, osób (osoba, pracownik, student)
+Ograniczenie Javy (dziedziczenie jednobazowe), interfejsy (constants, method signatures, default methods, static methods, nested types), używanie interfejsu jako typu, metody default (można nic nie robić, przedefiniować, przedeklarować robiąc abstrakcyjną, błąd tej samej nazwy metod default), dziedziczenie interfejsów, słowo kluczowe extends dla interfejsów
+Ćwiczenia: modelowanie programu graficznego typu Paint
+Processing: lista poruszających się losowo obiektów, zderzenia, rozpadanie się na części, przyciskanie klawiszy i generowanie figur geometrycznych
+Wyjątki, blok try, catch, finally, instrukcja throw, wyjątki checked, unchecked, specyfikacja wyjątków rzucanych przez metodę
+https://javaconceptoftheday.com/java-inheritance-practice-coding-questions/
+https://docs.oracle.com/javase/tutorial/
+Dzień 6
+Listy jednokierunkowe, dwukierunkowe, ćwiczenia: własne algorytmy pracujące na listach, wstawianie, wyszukiwanie w liście, sortowania list
+Korzystanie z typów generycznych
+List, ArrayList, LinkedList
+Klasy zagnieżdżone wewnętrzne i statyczne, anonimowe, wyrażenia lambda
+Comparator, Comparable, sortowania tablic, kolekcji
+Ćwiczenia: baza danych z listą osób przechowywanych w pliku tekstowym z menu w pętli z wyszukiwaniem, dodawaniem, usuwaniem osób, generowanie rąk do gry w pokera, sprawdzenie jak często pojawia się poker
+Processing: generowanie obiektów po kliknięciu w ekran, generowanie prędkości kół przy mousedrag, zderzanie sfer z powiększaniem, znikaniem, gry w zestrzeliwaniem spadających sfer
+Processing: saper
+Set, SortedSet, NavigableSet, TreeSet
+Queue, Dequeue, PriorityQueue, ćwiczenia: scalania dwóch kolejek posortowanych w jedną
+Stack, ćwiczenia: sprawdzanie poprawności nawiasowania, obliczanie ONP (odwrotnej notacji polskiej)
+Struktury danych, interfejs, operacje
+https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/
+
+Dzień 7
+Graf, różnorodność grafów, graf skierowany, etykietowany, ważony, spójny (nieskierowany), prosty (nieskierowany, bez pętli i wielokrotnych krawędzi), stopień wierzchołka (ilość krawędzi wychodzących – incydentnych), krotność krawędzi
+Przykład teoretyczny: mosty w Królewcu, pojęcia: droga (bez powtarzania krawędzi), droga zamknięta, cykl Eulera (droga prosta przez wszystkie krawędzie), tw. Eulera, graf Eulerowski (wszystkie wierzchołki mają parzyste stopnie)
+Przykład teoretyczny: mapy, kolorowanie grafu, liczba chromatyczna grafu, kolorowanie grafu Petersena, tw. o czterech barwach dla grafów płaskich
+Przykład otwarty: modelowanie grafu w serwisie społecznościowym
+Przykład trudny: cykl Hamiltona (nieważony), problem komiwojażera w grafie pełnym, ważonym, wyszukać grafikę USA problem komiwojażera, dostawcy paczek, komunikacja satelit
+Sposoby reprezentacji grafów: macierz sąsiedztwa, macierz incydencji, listy sąsiedztwa
+Ćwiczenia: napisać klasy do reprezentacji grafów, wygenerować przykładowe grafy
+Ćwiczenia: algorytmy DFS, BFS, tworzenie i wyświetlanie labiryntu, algorytmy Kruskala, Prima, Dijekstry, Floyda-Warshalla
+Processing: wyświetalnie grafu na płaszczyźnie, dodawanie wierzchołków z menu, chodzenie po labiryncie
+Dzień 8
+Drzewa, korzeń, węzeł, liść
+Ćwiczenie: zaimplementować strukturę do przechowywania drzewa
+Drzewa binarne, BST, pre-order, in-order, post-order
+Ćwiczenia: zaimplementować strukturę do przechowywania drzew binarnych, operacje na drzewie, wyszukiwanie, wstawianie (wyszukiwanie następnika, poprzednika), usuwanie (zastępowanie następnikiem lub poprzednikiem)
+Przykład: drzewa czerwono-czarne, drzewa AVL
+Map, HashMap, LinkedHashMap, TreeMap
+Processing: wyświetlanie znalezionej drogi w labiryncie
+Dzień 9
+Programowanie dynamiczne, wybór zachłanny, własność optymalnej podstruktury
+Przykład: łatwy problem plecakowy ciągły, trudny problem plecakowy dyskretny
+Ćwiczenia: jaka jest minimalna liczba monet potrzebna do wydania n zł reszty, przyjmując, że w obrocie są monety o zadanych nominałach, zadanie o autobusie jeżdżącym po Manhattanie w kierunku NE i mającym zebrać maksymalną liczbę pasażerów na skrzyżowaniach, dyskretny problem plecakowy
+Dziel i zwyciężaj
+Ćwiczenia: oprogramowanie QuickSorta, przejrzenie listy problemów w wyszukiwarce internetowej: znalezienie minimalnej ilości sal do prowadzenia zajęć, przejechanie trasy na autostradach ze stacjami benzynowymi, uczta kinomana, wyszukiwanie ciekawych zadań na stronach:
+Konkursy i strony z zadaniami: wyszukać strony jak https://pl.spoj.com/
+
+Dzień 10
+Programowanie współbieżne, https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/package-summary.html (dokumentacja)
+Monitory obiektów, synchronized, wait, notify, notifyAll, Semaphore, podpakiet locks, podpakiet atomic
+Thread, Runnable, Callable, ThreadFactory, stany wątków
+Współbieżne kolekcje (BlockingQueue, BlockingDequeue, TransferQueue, ConcurrentMap, ConcurrentNavigableMap)
+Pule wątków, Executor, ExecutorService, ScheduledExecutorService, CompletionService, Future, ScheduledFuture, RunnableScheduledFuture
+Ćwiczenia praktyczne na bazie problemów teoretycznych: producenci/konsumenci przy pomocy monitora i wewnętrznego bufora, semaforów, locków, CompletionService, problem 5 filozofów (deadlock, livelock), czytelnicy/pisarze (RRWL)
+Ćwiczenie praktyczne i znowu trochę teorii: system do rezerwacji miejsc (w kinach, hotelach, pociągach, samolotach), architektura, elementy REST, współbieżności, transakcji, deadlock, 2PC (phase commit)
+Dzień 11
+JSON, REST, poziomy REST, starsza książka o REST: Apress „Spring REST”
+Główne różnice pomiędzy słoniem a architekturą mikro-serwisów (przykład: produkty, zamówienia, płatności)
+Konteneryzacja, instalacja Docker Desktop
+Frameworki do mikro-serwisów, zapytać LLM-a o frameworki w różnych językach programowania, Spring Boot, Express jednymi z nich
+Ćwiczenie: pierwsze mikro-serwisy typu w kontenerach w Spring Boot, Express (być może z wykorzystaniem LLM)
+Opis architektury szkieletu aplikacji, instalacja, budowanie aplikacji https://github.com/czasopismo-MATINF/Social-and-Ad-Website-Scaffold (GitHub)
+Omówienie warstw aplikacji pojedynczego mikro-serwisu backendu w Spring Boot na podstawie przygotowanej aplikacji (JPA, serwisy, kontrolery)
+Omówienie architektury aplikacji z trzema punktami wejścia (frontend, gateway, generator tokenów JWT) na podstawie przygotowanej aplikacji
+Opowiadanie o chmurach, VM-kach, architektura chmur (jest to, co chciałoby się, by było), książka Wiley „Visualizing Google Cloud”
+Architektura mikro-serwisów, książka Maning „Microservices Patterns”, strona https://microservices.io/, wzorce projektowe architektury mikro-serwisów, o Spring Cloud
+Dzień 12
+Pełen trójwarstwowy mikro-serwis backendu z konteneryzacją np. do edycji rekordów osób w bazie danych w Spring Boot, MVC, JPA, Postgres, Docker Compose, bez i z OpenAPI (być może z wykorzystaniem LLM), wykorzystanie Postmana; fakultatywnie: walidacja, wyjątki, paginacja;
+Czego brakuje, nad czym się zastanowić: skalowalność pozioma i pionowa; zabezpieczenia; obserwowalność; testowanie; dokumentacja projektowa, implementacyjna, użytkowa; rozbudowa i wdrożenia (nowe wersje); automatyzacja i DevOps; keszowanie;
+Dzień 13
+Przegląd JavaScript, ES6
+Node (nvm) Express
+Vite, React, MUI
+Ćwiczenie: prosta, reaktywna strona w React jako fullstack
+Rozpytać LLM o inne frameworki JavaScriptowe, ich własności, jak dobierać framework do projektu, opinia: kluczowe jest pojęcie komponentu
+Dzień 14
+Dzień 15
+Powtórka, pytania, wzajemne dzielenie się doświadczeniem, np.:
+Wykorzystanie LLM-ów do generowania projektów
+Społecznościowe serwisy do szukania pracy, subiektywne opinie na temat problemów związanych z pracą jako programista, freelancer
+Przegląd pytań z rozmów kwalifikacyjnych, rozmowa z LLM-em jako rekruterem
