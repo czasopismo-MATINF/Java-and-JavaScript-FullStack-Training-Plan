@@ -137,10 +137,15 @@ Dzień 12
 Pełen trójwarstwowy mikro-serwis backendu z konteneryzacją np. do edycji rekordów osób w bazie danych w Spring Boot, MVC, JPA, Postgres, Docker Compose, bez i z OpenAPI (być może z wykorzystaniem LLM), wykorzystanie Postmana; fakultatywnie: walidacja, wyjątki, paginacja;
 Czego brakuje, nad czym się zastanowić: skalowalność pozioma i pionowa; zabezpieczenia; obserwowalność; testowanie; dokumentacja projektowa, implementacyjna, użytkowa; rozbudowa i wdrożenia (nowe wersje); automatyzacja i DevOps; keszowanie;
 Dzień 13
-Przegląd JavaScript, ES6
-Node (nvm) Express
+Przegląd JavaScript, LLM – dodatki w wersjach po ES6, https://javascript.info/:
+zmienne (var, let,const); typy (wrappers Number, BitInt, Math, String (`${}`), Boolean, null, undefined, Object, Symbol, typeof, konwersje, hints); wybrane operatory (==, ===, ,, ??); loops (for of, for in); funkcje (parametry domyślne, wyrażenia funkcyjne, funkcje strzałkowe, rest params …, arguments, spreading ...[]{}); obiekty (props, delete, computed props, in, uporządkowanie props-ów, this, constructors, new, ?., ?.(), ?.[]); blok try-catch-finally;
+tablice (forEach, map, flatMap, filter, map, reduce, destructuring [,...]=, destructuring dla obiektów), iterables (Symbol.iterator, for of, Array.from), Map, Set;
+Pominąć: Lexical Scopes, closures, prototypes (__proto__, [[Prototype]], prototype); Zamiast tego: classes, getters, setters, class fields, losing this, extends, overriding methods and fields, super ([[HomeObject]]), static, protected (_), private (#);
+Promises, chaining, Thenables, async, await; fetch; Long Polling, Web Socket, Server Sent Events; generators; modules, 
+Node (nvm), Express
 Vite, React, MUI
 Ćwiczenie: prosta, reaktywna strona w React jako fullstack
+Z LLM: sandbox, SOP (Same Origin Policy), CORS (Cross-origin Resource Sharing, rozszerzenie SOP, kto może czytać odpowiedzi), CSP (Content Security Policy, skąd można ładować skrypty), SRI (Subresource Integrity), XSS (Cross-site Scripting, wrzucenie kodu na cudzą stronę), CSRF (Cross-site Request Forgery, wykonanie requestu do cudzego serwera);
 Rozpytać LLM o inne frameworki JavaScriptowe, ich własności, jak dobierać framework do projektu, opinia: kluczowe jest pojęcie komponentu
 Dzień 14
 Dzień 15
