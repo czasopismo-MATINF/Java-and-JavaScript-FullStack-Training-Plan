@@ -1,8 +1,8 @@
 // Przygotowane z użyciem Microsoft Copilot.
 
-const express = require('express');
-const validator = require('validator');
-const { v4: uuidv4 } = require('uuid');
+import express from 'express';
+import validator from 'validator';
+import { v4 as uuidv4 } from 'uuid';
 
 const app = express();
 
@@ -71,13 +71,20 @@ app.delete('/personaldata/:uuid', validateUUID, (req, res) => {
 });
 
 app.use((err, req, res, next) => {
+
+    if (
+        err instanceof SyntaxError &&
+        err.status === 400
+    ) {
+        return res.status(400).json({
+            error: "Client error."
+        });
+    }
+
     res .status(500)
         .json({
             "message" : "Error on server."
         });
 })
 
-// Start the server
-app.listen(3000, () => {
-    console.log('Server is running on http://localhost:3000');
-});
+export default app;

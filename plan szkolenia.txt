@@ -43,7 +43,7 @@ Pętla for, ćwiczenia: wypisanie 10 razy dowolnego napisu, wypisanie liczb parz
 Pętla while, do-while, ćwiczenia: odgadywanie liczby wylosowanej przez algorytm, kalkulator z dnia poprzedniego z zapętlonym menu, ćwiczenia na zagnieżdżone pętle: rysowanie figur na konsoli – trójkąty, prostokąty wypełnione lub nie, wyrysowanie połówki choinki, wyrysowanie tabliczki mnożenia, wyrysowanie szachownicy ox o zadanym rozmiarze, wyrysowanie tabelki z bokami -|+, wypisać wszystkie znaki ascii
 Instrukcje break, continue
 Metody i funkcje, parametry, argumenty, wartość zwracana, ćwiczenia: napisać metodę sprawdzającą czy funkcja jest pierwsza, wypisywanie liczb pierwszych z zadanego przedziału, napisać metodę obliczającą sumę dzielników, poszukiwanie liczb doskonałych i zaprzyjaźnionych, metoda obliczająca sumę cyfr danej liczby, poszukiwanie liczb, w których suma cyfr jest ich dzielnikiem
-Rekurencja, stos, ćwiczenia: liczby Fibonaciiego (przez stos i rekurencję), silnia, problem Hanoi
+Rekurencja, stos, ćwiczenia: liczby Fibonacciego (przez stos i rekurencję), silnia, problem Hanoi
 Metoda varargs, pętla foreach, parametry funkcji main, ćwiczenia: kalkulator z parametrami z linii komend
 Dzień 3
 Tablice, inicjalizacja
@@ -142,7 +142,7 @@ zmienne (var, let,const); typy (wrappers Number, BitInt, Math, String (`${}`), B
 tablice (forEach, map, flatMap, filter, map, reduce, destructuring [,...]=, destructuring dla obiektów), iterables (Symbol.iterator, for of, Array.from), Map, Set;
 Pominąć: Lexical Scopes, closures, prototypes (__proto__, [[Prototype]], prototype); Zamiast tego: classes, getters, setters, class fields, losing this, extends, overriding methods and fields, super ([[HomeObject]]), static, protected (_), private (#);
 Promises, chaining, Thenables, async, await; fetch; Long Polling, Web Socket, Server Sent Events; generators; modules; 
-Node (nvm), Express (https://www.geeksforgeeks.org/node-js/express-js/)
+Node (nvm), Express (https://www.geeksforgeeks.org/node-js/express-js/), serwer REST CRUD w Express z konteneryzacją i testami
 Vite, React, MUI, ćwiczenie: prosta, reaktywna strona w React jako fullstack
 Z LLM: sandbox, SOP (Same Origin Policy), CORS (Cross-origin Resource Sharing, rozszerzenie SOP, kto może czytać odpowiedzi), CSP (Content Security Policy, skąd można ładować skrypty), SRI (Subresource Integrity), XSS (Cross-site Scripting, wrzucenie kodu na cudzą stronę), CSRF (Cross-site Request Forgery, wykonanie requestu do cudzego serwera);
 Rozpytać LLM o inne frameworki JavaScriptowe, ich własności, jak dobierać framework do projektu, opinia: kluczowe jest pojęcie komponentu
