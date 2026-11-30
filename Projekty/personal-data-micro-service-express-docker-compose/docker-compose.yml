@@ -1,0 +1,15 @@
+services:
+
+  gateway:
+    build: ../PersonalDataExpressGateway
+    ports:
+      - "3000:3000"
+    container_name: gateway
+    depends_on:
+      - personaldata-service
+
+  personaldata-service:
+    build: ../PersonalDataMicroServiceExpress
+    container_name: personaldata-service
+    expose:
+      - "3000"
