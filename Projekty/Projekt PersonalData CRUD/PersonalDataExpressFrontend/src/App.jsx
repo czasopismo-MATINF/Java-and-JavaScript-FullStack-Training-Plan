@@ -16,28 +16,83 @@ function deleteUser(user) {
   });
 }
 
+function updateUser(user) {
+  console.log(user);
+  return fetch(`http://localhost:3000/personaldata/${user.uuid}`, {
+      method : "PUT",
+      headers: {
+        "Content-Type" : "application/json"
+      },
+      body : JSON.stringify(user)
+    }
+  )
+}
+
 const UsersContext = createContext();
 
 function User({user}) {
 
   const {users, setUsers} = useContext(UsersContext);
+  const [mode, setMode] = useState("display");
+  const [name, setName] = useState(user.name ?? "");
+  const [lastName, setLastName] = useState(user.lastName ?? "");
 
-  return(
-    <li key={user.uuid}>
-      {
-        [user.name, user.lastName].filter(Boolean).join(' ') || user.uuid
-      }
-      <button onClick={() => {
-        deleteUser(user)
-        .then(loadUsers)
-        .then(response => response.json())
-        .then(data => {
+  function saveUser() {
+    updateUser({
+      name : name,
+      lastName : lastName,
+      uuid : user.uuid
+    }) .then(loadUsers)
+       .then(response => response.json())
+       .then(data => {
           setUsers(data);
           console.log(data);
-        })}}
-    >usuń</button>
-    </li>
-  );
+       })
+       .then(() => setMode("display"));
+  }
+
+  if(mode == "display") {
+    return(
+      <li key={user.uuid}>
+        {
+          [user.name, user.lastName].filter(Boolean).join(' ') || user.uuid
+        }
+        <button onClick={() => {
+          deleteUser(user)
+          .then(loadUsers)
+          .then(response => response.json())
+          .then(data => {
+            setUsers(data);
+            console.log(data);
+          })}}
+      >usuń</button>
+      <button onClick={
+        () => setMode("edit")
+      }>edytuj</button>
+      </li>
+    );
+  } else if(mode == "edit") {
+    return (
+      <li key={user.uuid}>
+        <form>
+          <input onChange={(e) => setName(e.target.value)} type="text" value={name} />
+          <input onChange={(e) => setLastName(e.target.value)} type="text" value={lastName} />
+        </form>
+        <button onClick={() => {
+          deleteUser(user)
+          .then(loadUsers)
+          .then(response => response.json())
+          .then(data => {
+            setUsers(data);
+            console.log(data);
+          })}}
+      >usuń</button>
+      <button onClick={() => saveUser()}>zapisz</button>
+      </li>
+    );
+  } else {
+    return <li>Użytkownik</li>
+  }
 
 }
 

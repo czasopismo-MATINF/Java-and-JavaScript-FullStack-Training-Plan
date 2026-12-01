@@ -46,7 +46,8 @@ function noSuchData(err, req, res, next) {
 app.use(express.json());
 
 app.use((req, res, next) => {
-    console.log(`Request ${req.method} ${req.path} ${req.body}`);
+    console.log(`Request Method: ${req.method} Path: ${req.path} Body: ${req.body}`);
+    console.log("Body : " + JSON.stringify(req.body));
     next();
 });
 
