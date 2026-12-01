@@ -47,10 +47,9 @@ function User({user}) {
   const [lastName, setLastName] = useState(user.lastName ?? "");
 
   function saveUser() {
-    updateUser({
+    updateUser({ ...user,
       name : name,
-      lastName : lastName,
-      uuid : user.uuid
+      lastName : lastName
     }) .then(() => loadUsersAndReload(setUsers))
        .then(() => setMode("display"));
   }
