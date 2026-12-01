@@ -4,11 +4,43 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 
-function App() {
-  const [count, setCount] = useState(0)
+async function loadUsers() {
+  return await fetch("http://localhost:3000/personaldata");
+}
 
+function Users(props) {
   return (
     <>
+    <ul>
+      {
+      props.users.map(user => 
+        <li id={user.uuid}>{user.name} {user.lastName}</li>
+      )
+      }
+    </ul>
+    </>
+  )
+}
+
+function App() {
+  
+  const [users, setUsers] = useState([]);
+  const [count, setCount] = useState(0)
+  
+  return (
+    <>
+      <button type="button" onClick={() => {
+        loadUsers()
+        .then((response) => response.json())
+        .then((data) => {
+          setUsers(data);
+          console.log(data);
+        })}}>
+
+        Załaduj użytkowników
+      </button>
+      <Users users={users} />
+
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
