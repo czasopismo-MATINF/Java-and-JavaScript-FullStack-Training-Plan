@@ -143,7 +143,7 @@ tablice (forEach, map, flatMap, filter, map, reduce, destructuring [,...]=, dest
 Pominąć: Lexical Scopes, closures, prototypes (__proto__, [[Prototype]], prototype); Zamiast tego: classes, getters, setters, class fields, losing this, extends, overriding methods and fields, super ([[HomeObject]]), static, protected (_), private (#);
 Promises, chaining, Thenables, async, await; fetch; Long Polling, Web Socket, Server Sent Events; generators; modules; 
 Node (nvm), Express (https://www.geeksforgeeks.org/node-js/express-js/), serwer REST CRUD w Express z konteneryzacją i testami
-Vite, React, MUI, ćwiczenie: prosta, reaktywna strona w React jako fullstack
+Vite, React, MUI, ćwiczenie: prosta, reaktywna strona CRUD w React jako fullstack (https://www.w3schools.com/react/): instalacja Vite, transpiler, wirtualny DOM, JSX, stan, komponenty, expressions, props, hooks (useState, useEffect, useContext, useRef, useReducer, useCallback, useMemo)
 Z LLM: sandbox, SOP (Same Origin Policy), CORS (Cross-origin Resource Sharing, rozszerzenie SOP, kto może czytać odpowiedzi), CSP (Content Security Policy, skąd można ładować skrypty), SRI (Subresource Integrity), XSS (Cross-site Scripting, wrzucenie kodu na cudzą stronę), CSRF (Cross-site Request Forgery, wykonanie requestu do cudzego serwera);
 Rozpytać LLM o inne frameworki JavaScriptowe, ich własności, jak dobierać framework do projektu, opinia: kluczowe jest pojęcie komponentu
 Dzień 14
