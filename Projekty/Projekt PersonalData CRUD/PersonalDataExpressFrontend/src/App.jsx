@@ -6,6 +6,15 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 
+function loadUsersAndReload(setUsers) {
+   return fetch("http://localhost:3000/personaldata")
+        .then(response => response.json())
+        .then(data => {
+          setUsers(data);
+          console.log(data);
+        });
+}
+
 function loadUsers() {
   return fetch("http://localhost:3000/personaldata");
 }
@@ -42,56 +51,53 @@ function User({user}) {
       name : name,
       lastName : lastName,
       uuid : user.uuid
-    }) .then(loadUsers)
-       .then(response => response.json())
-       .then(data => {
-          setUsers(data);
-          console.log(data);
-       })
+    }) .then(() => loadUsersAndReload(setUsers))
        .then(() => setMode("display"));
   }
 
   if(mode == "display") {
+    
     return(
+      
       <li key={user.uuid}>
         {
           [user.name, user.lastName].filter(Boolean).join(' ') || user.uuid
         }
-        <button onClick={() => {
+      
+      <button onClick={() => {
           deleteUser(user)
-          .then(loadUsers)
-          .then(response => response.json())
-          .then(data => {
-            setUsers(data);
-            console.log(data);
-          })}}
-      >usuń</button>
+          .then(() => loadUsersAndReload(setUsers))}}>usuń</button>
+      
       <button onClick={
         () => setMode("edit")
       }>edytuj</button>
+      
       </li>
+    
     );
+
   } else if(mode == "edit") {
+    
     return (
+    
       <li key={user.uuid}>
         <form>
           <input onChange={(e) => setName(e.target.value)} type="text" value={name} />
           <input onChange={(e) => setLastName(e.target.value)} type="text" value={lastName} />
         </form>
-        <button onClick={() => {
+    
+      <button onClick={() => {
           deleteUser(user)
-          .then(loadUsers)
-          .then(response => response.json())
-          .then(data => {
-            setUsers(data);
-            console.log(data);
-          })}}
-      >usuń</button>
+          .then(() => loadUsersAndReload(setUsers))}}>usuń</button>
+
       <button onClick={() => saveUser()}>zapisz</button>
+      
       </li>
+    
     );
+
   } else {
-    return <li>Użytkownik</li>
+    return <li>Nieznany tryb wyświetlania użytkownika.</li>
   }
 
 }
@@ -105,27 +111,26 @@ function Users(props) {
     </ul>
     </>
   )
+
 }
 
 function App() {
   
   const [users, setUsers] = useState([]);
+
   useEffect(() => {
-    loadUsers()
-    .then((response) => response.json())
-    .then((data) => {
-      setUsers(data);
-      console.log("Ładowanie użytkowników z effect.");
-    })}, []);
+    loadUsersAndReload(setUsers)
+      .then(() => console.log("Ładowanie użytkowników z effect."));
+    }, []);
+
   return (
     <>
     <UsersContext.Provider value={{users, setUsers}}>
       <button type="button" onClick={() => {
-        loadUsers()
-        .then((response) => response.json())
+        loadUsersAndReload(setUsers)
         .then((data) => {
-          setUsers(data);
           console.log("Ładowanie użytkowników z przycisku.");
+          console.log(data);
         })}}>
         Załaduj użytkowników
       </button>
