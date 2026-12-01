@@ -1,6 +1,6 @@
 // Przygotowane z użyciem Microsoft Copilot i GitHub Copilot.
 
-import { useState } from 'react'
+import { useState, useContext, createContext, useEffect } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -16,24 +16,37 @@ function deleteUser(user) {
   });
 }
 
+const UsersContext = createContext();
+
+function User({user}) {
+
+  const {users, setUsers} = useContext(UsersContext);
+
+  return(
+    <li key={user.uuid}>
+      {
+        [user.name, user.lastName].filter(Boolean).join(' ') || user.uuid
+      }
+      <button onClick={() => {
+        deleteUser(user)
+        .then(loadUsers)
+        .then(response => response.json())
+        .then(data => {
+          setUsers(data);
+          console.log(data);
+        })}}
+    >usuń</button>
+    </li>
+  );
+
+}
+
 function Users(props) {
 
   return (
     <>
     <ul>
-      {
-      props.users.map(user => 
-      (  
-        <li key={user.uuid}>
-          {
-            [user.name, user.lastName].filter(Boolean).join(' ') || user.uuid
-          }
-          <button onClick={() => {
-            deleteUser(user)  
-        }}>usuń</button>
-        </li>
-      ))
-      }
+      {props.users.map(user => <User user={user} />)}
     </ul>
     </>
   )
@@ -42,21 +55,27 @@ function Users(props) {
 function App() {
   
   const [users, setUsers] = useState([]);
-  const [count, setCount] = useState(0)
-  
+  useEffect(() => {
+    loadUsers()
+    .then((response) => response.json())
+    .then((data) => {
+      setUsers(data);
+      console.log("Ładowanie użytkowników z effect.");
+    })}, []);
   return (
     <>
+    <UsersContext.Provider value={{users, setUsers}}>
       <button type="button" onClick={() => {
         loadUsers()
         .then((response) => response.json())
         .then((data) => {
           setUsers(data);
-          console.log(data);
+          console.log("Ładowanie użytkowników z przycisku.");
         })}}>
         Załaduj użytkowników
       </button>
       <Users users={users} />
-
+    </UsersContext.Provider>
     </>
   )
 }
