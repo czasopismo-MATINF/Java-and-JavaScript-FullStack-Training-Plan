@@ -50,6 +50,13 @@ app.use((req, res, next) => {
     next();
 });
 
+app.get('/personaldata', (req, res) => {
+    res .status(200)
+        .send(
+            [ ...users.values() ]
+        );
+});
+
 app.get('/personaldata/:uuid', validateUUID, getData, noSuchData);
 
 app.post('/personaldata', (req, res) => {
