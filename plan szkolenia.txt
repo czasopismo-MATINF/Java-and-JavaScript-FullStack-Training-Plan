@@ -145,8 +145,13 @@ Promises, chaining, Thenables, async, await; fetch; Long Polling, Web Socket, Se
 Node (nvm), Express (https://www.geeksforgeeks.org/node-js/express-js/), serwer REST CRUD w Express z konteneryzacją i testami
 Vite, React, MUI, ćwiczenie: prosta, reaktywna strona CRUD w React jako fullstack (https://www.w3schools.com/react/): instalacja Vite, transpiler, wirtualny DOM, JSX, stan, komponenty, expressions, props, hooks (useState, useEffect, useContext, useRef, useReducer, useCallback, useMemo)
 Z LLM: sandbox, SOP (Same Origin Policy), CORS (Cross-origin Resource Sharing, rozszerzenie SOP, kto może czytać odpowiedzi), CSP (Content Security Policy, skąd można ładować skrypty), SRI (Subresource Integrity), XSS (Cross-site Scripting, wrzucenie kodu na cudzą stronę), CSRF (Cross-site Request Forgery, wykonanie requestu do cudzego serwera);
-Rozpytać LLM o inne frameworki JavaScriptowe, ich własności, jak dobierać framework do projektu, opinia: kluczowe jest pojęcie komponentu
+https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks, rozpytać LLM o inne frameworki JavaScriptowe, ich własności, jak dobierać framework do projektu, opinia: kluczowe jest pojęcie komponentu
 Dzień 14
+Na podstawie Microsoft Copilot, Google Gemini:
+Cechy kodu: poprawność (correctness), bezpieczeństwo (security), niezawodność (reliability, fail fast, defense programming), testowalność (testability), łatwość utrzymania (maintainability), kompatybilność wsteczna (backward compatibility), czytelność (readability), prostota (simplicity), self-documenting code (domain-driven naming), przewidywalny (predictability), modularny (modularity), luźne powiązania (low coupling), spójność (consistency, high cohesion), wydajny (skalowalność, elastyczność, performance), obserwowalność (observability, logi)
+DRY, KISS, YAGNI, SOLID
+Piramida jakości: (1-kod działa poprawnie, 2-kod jest bezpieczny, 3-kod jest odporny na błędy, 4-kod da się testować, 5-kod da się utrzymywać, 6-kod jest czytelny, 7-kod jest elegancki)
+Code smells: large class, data class, lazy class, long method, too many params, duplicate code, comments, feature envy, primitive obsession, data clumps, switch statement everywhere, shotgun surgery, divergent change, cyclic dependencies, leaky abstraction, anemic domain model
 Dzień 15
 Powtórka, pytania, wzajemne dzielenie się doświadczeniem, np.:
 Wykorzystanie LLM-ów do generowania projektów
